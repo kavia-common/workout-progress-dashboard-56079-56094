@@ -1,0 +1,4 @@
+{
+    "command": "npm run dev -- -p <port> -H <host>",
+    "working_directory": "/home/kavia/workspace/code-generation/workout-progress-dashboard-56079-56094/fitness_tracker_frontend"
+}
